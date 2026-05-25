@@ -1,0 +1,21 @@
+{
+  "name": "convex-codex-plugin",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Open source Codex plugin for Convex development workflows.",
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "validate:plugin": "python3 ${CODEX_HOME:-$HOME/.codex}/skills/.system/plugin-creator/scripts/validate_plugin.py plugins/convex",
+    "validate:json": "node -e \"for (const f of ['.agents/plugins/marketplace.json','plugins/convex/.codex-plugin/plugin.json','plugins/convex/.mcp.json']) JSON.parse(require('fs').readFileSync(f, 'utf8'))\"",
+    "audit:fixtures": "node plugins/convex/scripts/convex-static-audit.mjs tests/fixtures/risky-convex-app"
+  },
+  "keywords": [
+    "codex",
+    "plugin",
+    "convex",
+    "mcp",
+    "agent-skills"
+  ],
+  "license": "MIT"
+}

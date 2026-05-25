@@ -1,0 +1,48 @@
+{
+  "name": "convex",
+  "version": "1.0.0",
+  "description": "Build, maintain, and audit Convex apps in Codex with focused skills, MCP deployment context, and setup checks.",
+  "author": {
+    "name": "Mauricio Rubio",
+    "url": "https://github.com/mauriciorubio2"
+  },
+  "homepage": "https://github.com/mauriciorubio2/convex-codex-plugin#readme",
+  "repository": "https://github.com/mauriciorubio2/convex-codex-plugin",
+  "license": "MIT",
+  "keywords": [
+    "convex",
+    "codex",
+    "plugin",
+    "backend",
+    "database",
+    "realtime",
+    "typescript",
+    "mcp",
+    "agent-skills"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Convex",
+    "shortDescription": "Use Convex from Codex with setup, schema, functions, auth, migrations, and performance workflows.",
+    "longDescription": "Convex gives Codex native guidance for building reactive TypeScript backends. It includes workflow skills inspired by Convex's official AI guidance, a bundled Convex MCP server configuration, setup and static audit helpers, and safety rules for development, preview, and production deployments.",
+    "developerName": "Mauricio Rubio",
+    "category": "Coding",
+    "capabilities": [
+      "Read",
+      "Write",
+      "MCP",
+      "TypeScript",
+      "Convex"
+    ],
+    "defaultPrompt": [
+      "Set up Convex in this app.",
+      "Review my Convex schema.",
+      "Audit Convex performance."
+    ],
+    "brandColor": "#EE342F",
+    "composerIcon": "./assets/convex-icon.svg",
+    "logo": "./assets/convex-logo.svg",
+    "screenshots": []
+  }
+}
